@@ -1,17 +1,21 @@
-# مستندات کامل پروژه RASA System v4.14
+# راهنمای قالب Rasa System Modern
+
+نسخهٔ اعلام‌شدهٔ قالب در شاخهٔ `main`، طبق سربرگ [`style.css`](style.css)، **۳٫۵** است. بخش‌های توصیفی پایین از راهنمای تاریخی RASA System v4.14 باقی مانده‌اند؛ شمارهٔ ۴٫۱۴ یا توضیحات قدیمی، مدرک نسخهٔ فعلی یا سازگاری آزموده‌شده نیستند.
 
 ## 📋 فهرست مطالب
-- [معرفی پروژه](#معرفی-پروژه)
-- [ویژگی‌های کلیدی](#ویژگی-های-کلیدی)
-- [ساختار پروژه](#ساختار-پروژه)
-- [راه‌اندازی](#راه-اندازی)
-- [کامپوننت‌ها](#کامپوننت-ها)
-- [استایل‌ها و متغیرها](#استایل-ها-و-متغیرها)
-- [جاوااسکریپت](#جاوااسکریپت)
-- [رسپانسیو](#رسپانسیو)
-- [مرورگرهای پشتیبانی شده](#مرورگرهای-پشتیبانی-شده)
-- [راهنمای توسعه](#راهنمای-توسعه)
-- [لیسانس](#لیسانس)
+- [معرفی پروژه](#rasa-overview)
+- [ویژگی‌های کلیدی](#rasa-features)
+- [ساختار پروژه](#rasa-structure)
+- [راه‌اندازی](#rasa-setup)
+- [کامپوننت‌ها](#rasa-components)
+- [استایل‌ها و متغیرها](#rasa-styles)
+- [جاوااسکریپت](#rasa-javascript)
+- [رسپانسیو](#rasa-responsive)
+- [مرورگرهای پشتیبانی شده](#rasa-browsers)
+- [راهنمای توسعه](#rasa-development)
+- [لیسانس](#rasa-license)
+
+<a name="rasa-overview"></a>
 
 ## 🎯 معرفی پروژه
 
@@ -27,6 +31,8 @@
 - بهینه‌سازی شده برای سرعت بالا
 - حجم کد کم بدون وابستگی‌های سنگین
 - سازگاری کامل با موبایل و تبلت
+
+<a name="rasa-features"></a>
 
 ## ✨ ویژگی‌های کلیدی
 
@@ -46,17 +52,22 @@
 - سازگاری با تمام دستگاه‌ها
 - منوهای واکنش‌گرا
 
+<a name="rasa-structure"></a>
+
 ## 📁 ساختار پروژه
 
-```
-rasa-system-v4.14/
-│
-├── style.css              # استایل‌های اصلی پروژه
-├── index.php             # صفحه اصلی و محتوای محصولات
-├── header.php            # هدر قالب
-├── footer.php            # فوتر سه‌بعدی
-└── README.md            # این فایل
-```
+راهنمای مسیرهای سورس نسخهٔ موجود در این مخزن:
+
+- [style.css](style.css): نسخه و مشخصات قالب.
+- [functions.php](functions.php): راه‌اندازی قالب و ثبت ویجت‌ها.
+- [elementor-widgets/](elementor-widgets/): پیاده‌سازی ویجت‌های المنتور.
+- [theme-settings.php](theme-settings.php): تنظیمات قالب.
+- [assets/css/](assets/css/) و [assets/js/](assets/js/): استایل‌ها و اسکریپت‌های قالب.
+- [index.php](index.php)، [header.php](header.php) و [footer.php](footer.php): نقاط ورود نمایش قالب.
+
+ثبت ویجت‌ها در `functions.php` فقط در صورت تعریف `ELEMENTOR_VERSION` انجام می‌شود. برای بررسی این ویجت‌ها، المنتور را در وردپرس آزمایشی فعال کنید. مقادیر درج‌شده در سربرگ `style.css` نتیجهٔ آزمون نسخه‌های جدید نیستند.
+
+<a name="rasa-setup"></a>
 
 ## 🚀 راه‌اندازی
 
@@ -69,16 +80,18 @@ rasa-system-v4.14/
 
 1. **دانلود قالب**:
    ```bash
-   git clone https://github.com/yourusername/rasa-system-v4.14.git
+   git clone https://github.com/hooshedigital/rasa-modern.git
    ```
 
 2. **آپلود به وردپرس**:
-   - فایل‌ها را در مسیر `wp-content/themes/rasa-system-v4.14/` قرار دهید
-   - از پنل مدیریت وردپرس، قالب را فعال کنید
+   - فایل‌ها را در مسیر `wp-content/themes/rasa-modern/` قرار دهید
+   - قالب را نخست در یک وردپرس آزمایشی فعال و بررسی کنید؛ این راهنما مجوز فعال‌سازی روی سایت زنده نیست
 
 3. **تنظیمات اولیه**:
    - هیچ تنظیمات اضافی نیاز نیست
    - قالب آماده استفاده است
+
+<a name="rasa-components"></a>
 
 ## 🧩 کامپوننت‌ها
 
@@ -135,6 +148,8 @@ rasa-system-v4.14/
 </footer>
 ```
 
+<a name="rasa-styles"></a>
+
 ## 🎨 استایل‌ها و متغیرها
 
 ### متغیرهای CSS
@@ -167,6 +182,8 @@ rasa-system-v4.14/
   100% { transform: rotateY(360deg); }
 }
 ```
+
+<a name="rasa-javascript"></a>
 
 ## ⚡ جاوااسکریپت
 
@@ -206,6 +223,8 @@ document.addEventListener('mousemove', (e) => {
 });
 ```
 
+<a name="rasa-responsive"></a>
+
 ## 📱 رسپانسیو
 
 ### Breakpoints
@@ -242,6 +261,8 @@ document.addEventListener('mousemove', (e) => {
 - **فوتر**: Grid چهار ستونه در دسکتاپ
 - **بخش دلایل**: Grid واکنش‌گرا
 
+<a name="rasa-browsers"></a>
+
 ## 🌐 مرورگرهای پشتیبانی شده
 
 | مرورگر | نسخه | وضعیت |
@@ -252,6 +273,8 @@ document.addEventListener('mousemove', (e) => {
 | Edge | 79+ | ✅ کامل |
 | iOS Safari | 12+ | ✅ کامل |
 | Chrome Android | 60+ | ✅ کامل |
+
+<a name="rasa-development"></a>
 
 ## 🛠 راهنمای توسعه
 
@@ -358,6 +381,8 @@ console.log('RASA System loaded');
 - قابلیت ناوبری با کیبورد
 - متن‌های توصیفی
 - ARIA attributes
+
+<a name="rasa-license"></a>
 
 ## 📄 لایسنس
 
