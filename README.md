@@ -56,15 +56,16 @@
 
 ## 📁 ساختار پروژه
 
-```
-rasa-system-v4.14/
-│
-├── style.css              # استایل‌های اصلی پروژه
-├── index.php             # صفحه اصلی و محتوای محصولات
-├── header.php            # هدر قالب
-├── footer.php            # فوتر سه‌بعدی
-└── README.md            # این فایل
-```
+راهنمای مسیرهای سورس نسخهٔ موجود در این مخزن:
+
+- [style.css](style.css): نسخه و مشخصات قالب.
+- [functions.php](functions.php): راه‌اندازی قالب و ثبت ویجت‌ها.
+- [elementor-widgets/](elementor-widgets/): پیاده‌سازی ویجت‌های المنتور.
+- [theme-settings.php](theme-settings.php): تنظیمات قالب.
+- [assets/css/](assets/css/) و [assets/js/](assets/js/): استایل‌ها و اسکریپت‌های قالب.
+- [index.php](index.php)، [header.php](header.php) و [footer.php](footer.php): نقاط ورود نمایش قالب.
+
+ثبت ویجت‌ها در `functions.php` فقط در صورت تعریف `ELEMENTOR_VERSION` انجام می‌شود. برای بررسی این ویجت‌ها، المنتور را در وردپرس آزمایشی فعال کنید. مقادیر درج‌شده در سربرگ `style.css` نتیجهٔ آزمون نسخه‌های جدید نیستند.
 
 <a name="rasa-setup"></a>
 
